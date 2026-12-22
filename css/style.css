@@ -10,9 +10,9 @@
   --ink:#101418;
   --muted:#5B666E;
   --line:#DCE4E9;
-  --accent:#2A7FA3;          /* bleu profond : texte, liens */
-  --accent-bright:#79C9EA;   /* bleu signature : motion, détails */
-  --accent-soft:#E3F2F9;
+  --accent:#1A35D6;          /* bleu profond : texte, liens */
+  --accent-bright:#6C82FF;   /* bleu signature : motion, détails */
+  --accent-soft:#E9ECFF;
   --dark:#0E1418;            /* footer */
   --ok:#1E9E6A;
   --warn:#C77E1F;
@@ -198,8 +198,8 @@ body.cursor-on .cursor{opacity:1}
 .lang span{color:var(--line)}
 .burger{
   display:none;align-items:center;justify-content:center;position:relative;
-  width:44px;height:44px;padding:0;border:1px solid var(--line);
-  border-radius:12px;background:var(--surface);color:var(--ink);cursor:pointer;
+  width:48px;height:48px;padding:0;border:1px solid var(--line);
+  border-radius:14px;background:var(--surface);color:var(--ink);cursor:pointer;
   transition:transform .3s var(--ease),background .3s,border-color .3s,color .3s;
   -webkit-tap-highlight-color:transparent;
 }
@@ -228,7 +228,7 @@ body.cursor-on .cursor{opacity:1}
 .btn-line{border-color:var(--ink);color:var(--ink);background:transparent}
 .btn-line:hover{background:var(--ink);color:#fff}
 .btn-accent{background:var(--accent-bright);color:var(--ink)}
-.btn-accent:hover{box-shadow:0 12px 30px -10px rgba(121,201,234,.8)}
+.btn-accent:hover{box-shadow:0 12px 30px -10px rgba(108,130,255,.8)}
 .btn .arr{transition:transform .4s var(--ease)}
 .btn:hover .arr{transform:translate(3px,-3px)}
 @media (hover:hover) and (pointer:fine){
@@ -458,7 +458,7 @@ form.contact-form{display:grid;gap:1.1rem}
   transform:translate(var(--magnet-x,0px),var(--magnet-y,0px));
   transition:all .4s var(--ease);
 }
-.btn-giant:hover{box-shadow:0 24px 60px -18px rgba(121,201,234,.7)}
+.btn-giant:hover{box-shadow:0 24px 60px -18px rgba(108,130,255,.7)}
 @media (hover:hover) and (pointer:fine){
   .btn-giant:hover{transform:translate(var(--magnet-x,0px),var(--magnet-y,0px)) translateY(-3px) scale(1.02)}
 }
@@ -567,7 +567,7 @@ form.contact-form{display:grid;gap:1.1rem}
   .menu{
     position:fixed;inset:0;z-index:89;background:var(--ink);color:#fff;
     flex-direction:column;align-items:flex-start;justify-content:center;
-    gap:0;padding:6rem 2rem 2rem;margin:0;
+    gap:0;padding:4rem 2.2rem 2rem;margin:0;
     clip-path:inset(0 0 100% 0);transition:clip-path .65s var(--ease-expo);
     transform:none;border:0;
   }
@@ -575,8 +575,8 @@ form.contact-form{display:grid;gap:1.1rem}
   .menu li{overflow:hidden;width:100%;list-style:none}
   .menu a{
     display:block;color:#fff;text-decoration:none;
-    font:800 clamp(1.35rem,6vw,1.7rem)/1.3 var(--font-title);letter-spacing:-.02em;
-    padding:.45rem 0;transform:translateY(115%);
+    font:800 clamp(2.1rem,10vw,3rem)/1.35 var(--font-title);letter-spacing:-.02em;
+    padding:.3rem 0;transform:translateY(115%);
     transition:transform .55s var(--ease-expo),color .3s,padding-left .3s var(--ease);
   }
   .menu a:hover{color:var(--accent-bright);padding-left:.6rem}
@@ -587,8 +587,8 @@ form.contact-form{display:grid;gap:1.1rem}
   .menu.open li:nth-child(4) a{transition-delay:.37s}
   body.menu-open{overflow:hidden}
   body.menu-open .site-header{background:transparent;border-bottom-color:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
-  body.menu-open .burger{color:var(--ink);border-color:var(--accent-bright);background:var(--accent-bright)}
-  body.menu-open .burger:hover{background:var(--accent);border-color:var(--accent)}
+  body.menu-open .burger{color:#fff;border-color:rgba(255,255,255,.45);background:rgba(255,255,255,.08)}
+  body.menu-open .burger:hover{background:rgba(255,255,255,.15)}
   body.menu-open .nav-tools{position:relative;z-index:100}
   body.menu-open .brand{opacity:0;pointer-events:none}
   .brand{transition:opacity .3s}
@@ -655,7 +655,7 @@ form.contact-form{display:grid;gap:1.1rem}
 .card{position:relative}
 .card::after{
   content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;
-  background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(121,201,234,.22),transparent 65%);
+  background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(108,130,255,.22),transparent 65%);
   transition:opacity .35s;
 }
 .card:hover::after{opacity:1}
@@ -984,3 +984,29 @@ form.contact-form{display:grid;gap:1.1rem}
   .card figure img,.sc-media img{transition:none!important}
   .card:hover figure img,.sc-link:hover .sc-media img{transform:none!important}
 }
+
+.about-grid>*,main .wrap>*{min-width:0}
+main p,main a{overflow-wrap:anywhere}
+@media(max-width:600px){.portrait{width:100%;max-width:100%;margin-inline:0;left:0;right:0;transform:none;rotate:none;justify-self:stretch;box-sizing:border-box}.portrait .ph,.portrait img{max-width:100%;margin-inline:0}}
+
+.brand .logo-nom{width:auto;height:30px}
+.logo-sign{display:block;width:min(240px,60vw);height:auto;margin:1.5rem auto 0;padding-bottom:1.5rem}
+/* Confort tactile et petits écrans */
+.menu .menu-cv{display:none}
+@media (pointer:coarse){
+  .lang button,.brand,.back-link,.to-top,.fbtn,.site-footer nav a{min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center}
+  .sc-dot{position:relative}
+  .sc-dot::after{content:"";position:absolute;inset:-16px -4px}
+  input,textarea,select{font-size:16px}
+}
+@media (max-width:900px){.menu .menu-cv{display:block}}
+@media (max-width:480px){
+  .sc-info h3{font-size:clamp(1.5rem,8vw,2rem);overflow-wrap:anywhere}
+  .wa-float{width:48px;height:48px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px))}
+  .site-footer{padding-bottom:4.5rem}
+}
+@media (pointer:coarse){a.mega{min-height:44px;display:flex;align-items:center}}
+.brand{flex:none}.brand .logo-nom{flex:none;width:auto;height:30px;max-width:none;object-fit:contain}
+@media (max-width:380px){.brand .logo-nom{height:22px}.nav{gap:.5rem}.nav-tools{gap:.4rem}.site-header .wrap{padding-inline:14px}}
+/* Tablettes : menu resserré pour tenir sur une ligne */
+@media (min-width:761px) and (max-width:1020px){.menu{gap:0}.menu li a{padding-inline:.4rem;font-size:.68rem;letter-spacing:.02em}.menu .menu-cv{display:none}.site-header .wrap{padding-inline:16px}.nav{gap:.5rem}.nav-tools{gap:.5rem}.nav-tools .btn{padding:.6rem .8rem!important}.brand .logo-nom{height:24px}}

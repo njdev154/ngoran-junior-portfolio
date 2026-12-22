@@ -1,0 +1,11 @@
+/* Intro : point bleu, tracé NJ, nom, puis sortie en diagonale */
+.nj-intro{display:none}
+.intro-on .nj-intro{display:grid;place-content:center;justify-items:center;gap:1.6rem;position:fixed;inset:0;z-index:999;background:#101418;cursor:pointer;clip-path:polygon(0 0,100% 0,100% 130%,0 100%);animation:nj-out .7s 1.9s cubic-bezier(.76,0,.24,1) forwards}
+.nj-mark{position:relative;width:min(150px,38vw)}
+.nj-mark img{display:block;width:100%;height:auto;clip-path:inset(0 100% 0 0);animation:nj-draw .8s .45s cubic-bezier(.65,0,.35,1) forwards}
+.nj-dot{position:absolute;left:83.99%;top:0.00%;width:13.91%;aspect-ratio:1;border-radius:50%;background:#1a35f0;animation:nj-dot 1.25s cubic-bezier(.34,1.4,.64,1) both}
+.nj-name{width:min(170px,44vw);height:auto;opacity:0;animation:nj-name .45s 1.25s ease-out forwards}
+@keyframes nj-dot{0%{transform:translate(-190%,190%) scale(0)}25%{transform:translate(-190%,190%) scale(1)}45%{transform:translate(-190%,190%) scale(2.2,.8)}100%{transform:none}}
+@keyframes nj-draw{to{clip-path:inset(0)}}
+@keyframes nj-name{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes nj-out{to{clip-path:polygon(0 0,100% 0,100% 0,0 -30%);visibility:hidden}}

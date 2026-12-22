@@ -2,15 +2,26 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-p6kfOR7QeU0c8y+V2FVytWeuzuso0yq3RkboZxfQ7zA='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://formspree.io; form-action https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>À propos — Portfolio N'Goran Junior</title>
-<meta name="description" content="Qui est N'Goran Junior : étudiant en Informatique Développeur d'Applications à Pigier Abidjan, en stage chez YA Consulting, futur développeur Full-Stack.">
+<link rel="canonical" href="https://njdev154.github.io/ngoran-junior-portfolio/pages/a-propos.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="À propos — Portfolio N'Goran Junior">
+<meta property="og:description" content="Qui est N'Goran Junior : étudiant en Informatique Développeur d'Applications à Pigier Abidjan, ancien stagiaire chez YA Consulting, futur développeur Full-Stack.">
+<meta property="og:url" content="https://njdev154.github.io/ngoran-junior-portfolio/pages/a-propos.html">
+<meta property="og:image" content="https://njdev154.github.io/ngoran-junior-portfolio/assets/images/portrait-junior.webp">
+
+<meta name="description" content="Qui est N'Goran Junior : étudiant en Informatique Développeur d'Applications à Pigier Abidjan, ancien stagiaire chez YA Consulting, futur développeur Full-Stack.">
 <meta name="theme-color" content="#F5F8FA">
-<link rel="icon" type="image/svg+xml" href="../assets/images/logo-nj.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/images/favicon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
+<script src="../js/garde.js"></script>
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Aller au contenu</a>
@@ -29,7 +40,7 @@
 <header class="site-header">
   <div class="wrap nav">
     <a class="brand" href="../index.html" aria-label="N'Goran Junior, accueil">
-      <img src="../assets/images/logo-nj.svg" alt="NJ" width="44" height="44">
+      <img class="logo-nom" src="../assets/images/nom.webp" alt="ngoran.jr" width="411" height="96">
     </a>
     <ul class="menu" id="menu">
       <li><a href="../index.html" data-i18n="nav.home">Accueil</a></li>
@@ -37,6 +48,7 @@
       <li><a href="parcours.html" data-i18n="nav.journey">Parcours</a></li>
       <li><a href="a-propos.html" data-i18n="nav.about" aria-current="page">À propos</a></li>
       <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+    <li class="menu-cv"><a href="../assets/cv/CV_NGoran_Junior.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
     </ul>
     <div class="nav-tools">
       <div class="lang" role="group" aria-label="Langue">
@@ -63,8 +75,8 @@
           <figcaption><span>N'Goran Junior</span><span>Abidjan, CI</span></figcaption>
         </figure>
         <div class="reveal" style="--d:.1s">
-          <p data-i18n="ap.p1">Je m'appelle N'Goran Junior et je vis à Abidjan, à Yopougon. J'ai suivi ma formation en développement d'applications à Pigier Côte d'Ivoire et obtenu le BTS Informatique Développeur d'Applications.</p>
-          <p data-i18n="ap.p2">J'apprends en construisant. Chaque projet de ce portfolio m'a fait pratiquer une nouvelle partie du métier : du site statique en HTML, CSS et JavaScript jusqu'aux plateformes Laravel avec base de données. Depuis août 2026, je suis en stage de développement web chez YA Consulting, à Abidjan.</p>
+          <p data-i18n="ap.p1">Je m'appelle N'Goran Junior et je vis à Abidjan, à Yopougon. J'ai suivi ma formation en développement d'applications à Pigier Côte d'Ivoire et je suis admissible au BTS Informatique Développeur d'Applications.</p>
+          <p data-i18n="ap.p2">J'apprends en construisant. Chaque projet de ce portfolio m'a fait pratiquer une nouvelle partie du métier : du site statique en HTML, CSS et JavaScript jusqu'aux plateformes Laravel avec base de données. D'août à novembre 2026, j'ai effectué un stage de développement d'applications chez YA Consulting, à Abidjan, au sein d'une équipe de trois personnes.</p>
           <p data-i18n="ap.p3">Mon objectif est de devenir développeur web Full-Stack. Je suis ouvert aux stages, aux collaborations et aux petits projets de création de site.</p>
         </div>
       </div>
@@ -102,6 +114,7 @@
     <button class="to-top" type="button" data-i18n="foot.top">Haut ↑</button>
     <span>© <span id="year">2026</span></span>
   </div>
+<div class="wrap"><img class="logo-sign" src="../assets/images/signature.webp" alt="Signature de N'Goran Junior" width="640" height="200" loading="lazy"></div>
 </footer>
 
 <a class="wa-float" href="https://wa.me/2250161506296" target="_blank" rel="noopener" aria-label="WhatsApp">
@@ -115,8 +128,8 @@ window.PF_PAGE_EN = {
   "ap.kicker": "Who I am",
   "ap.title": "About",
   "ap.lead": "Computer science student at Pigier Côte d'Ivoire, I build websites and web applications to grow towards a Full-Stack developer career.",
-  "ap.p1": "My name is N'Goran Junior and I live in Yopougon, Abidjan. I studied application development at Pigier Côte d'Ivoire and earned the BTS Informatique Développeur d'Applications.",
-  "ap.p2": "I learn by building. Each project in this portfolio made me practise a new part of the job: from static sites in HTML, CSS and JavaScript to Laravel platforms with a database. Since August 2026, I have been a web development intern at YA Consulting, in Abidjan.",
+  "ap.p1": "My name is N'Goran Junior and I live in Yopougon, Abidjan. I studied application development at Pigier Côte d'Ivoire and I am eligible (admissible) for the BTS Informatique Développeur d'Applications.",
+  "ap.p2": "I learn by building. Each project in this portfolio made me practise a new part of the job: from static sites in HTML, CSS and JavaScript to Laravel platforms with a database. From August to November 2026, I was an application development intern at YA Consulting, in Abidjan.",
   "ap.p3": "My goal is to become a Full-Stack web developer. I am open to internships, collaborations and small website projects.",
   "ap.l1": "Location", "ap.l2": "Studies", "ap.v2": "BTS in Application Development · Pigier Côte d'Ivoire",
   "ap.l3": "Goal", "ap.v3": "Full-Stack web developer",

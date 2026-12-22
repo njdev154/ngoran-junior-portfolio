@@ -7,3 +7,7 @@ coverage/
 .DS_Store
 Thumbs.db
 *.log
+Cahier_des_charges*
+*.zip
+
+desktop.ini

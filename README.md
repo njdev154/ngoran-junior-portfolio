@@ -8,9 +8,7 @@ souris et au tactile, et animations réduites pour privilégier la lisibilité.
 ## Structure
 
 - `index.html` : accueil (hero, projets en carrousel, compétences, parcours,
-  à propos, demande de projet en 4 étapes, contact). Le parcours couvre six
-  besoins (SaaS, vitrine, mobile, e-commerce, IA et design) et se termine par un
-  brief avec envoi par formulaire ou WhatsApp.
+  à propos, contact).
 - `pages/projets.html` : les 7 projets + filtres
 - `pages/parcours.html` : timeline complète + « Ce que j'explore »
 - `pages/a-propos.html` : portrait, bio, faits, démarche

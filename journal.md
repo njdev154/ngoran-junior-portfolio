@@ -105,3 +105,11 @@
 - Fait : rétabli la sélection clavier native et indiqué que les formulaires transmettent leurs données à Formspree; conservé l'intro de 4,5 secondes demandée.
 - Vérifications : `node --check js\\main.js`, `git diff --check`, liens `href`/`src` et sources `srcset` locaux vérifiés sur 14 pages HTML.
 - À faire : confirmer que l'endpoint Formspree est bien configuré; vérifier visuellement les textes ajoutés sur un vrai téléphone et relire le cahier des charges WashMatic avec une source accessible.
+
+## 2026-12-21
+- Fait : CV mis à jour, BTS indiqué comme admissible, stage indiqué comme terminé, fiches WashMatic et YA SatScope restaurées, accueil allégé, balises de partage, sitemap, débordement mobile corrigé.
+- À faire : accord de YA Consulting pour les captures, test des formulaires en ligne.
+
+## 2026-12-21 (version finale)
+- Fait : menu corrigé sur tablette, textes anglais complétés, contrôle automatique réparé, cahier des charges retiré du dépôt local.
+- À faire : commit et push avec --force-with-lease, puis test en ligne sur de vrais appareils.

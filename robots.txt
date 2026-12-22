@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://njdev154.github.io/ngoran-junior-portfolio/sitemap.xml
