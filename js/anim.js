@@ -19,34 +19,6 @@
     giant.replaceWith(d);
   }
 
-  var m = $(".marquee-logos");
-  if (m) { var back = m.cloneNode(true); back.classList.add("marquee-back"); m.after(back); }
-
-  var rot = $(".rot b"), k = 0;
-  if (rot && !calme) setInterval(function () {
-    var list = rot.parentNode.dataset[en() ? "wen" : "wfr"].split("|"); rot.classList.add("out");
-    setTimeout(function () { rot.textContent = list[++k % list.length]; rot.classList.remove("out"); }, 350);
-  }, 2400);
-
-  var ph = $(".hero .portrait .ph");
-  if (ph) {
-    var deck = document.createElement("div"); deck.className = "deck";
-    var moi = $("img", ph).cloneNode(); moi.className = "moi"; moi.removeAttribute("style");
-    var photos = $$("#projets .sc-slide img").slice(0, 5);
-    var cards = photos.filter(Boolean).map(function (i) { var c = document.createElement("img"); c.src = i.getAttribute("src"); c.alt = i.alt; c.draggable = false; deck.appendChild(c); return c; });
-    var pose = function () { cards.forEach(function (c, i) { c.style.zIndex = 20 - i; c.style.opacity = i < 3 ? 1 : 0; c.style.transform = "translate(" + i * 13 + "px," + i * -6 + "px) rotate(" + i * 3.5 + "deg)"; }); };
-    var next = function () { var c = cards[0]; c.style.transform = "translateX(-75%) rotate(-14deg)"; setTimeout(function () { cards.push(cards.shift()); pose(); }, 260); };
-    ph.replaceWith(deck); pose();
-    var box = document.createElement("div"); box.className = "deck-box"; deck.before(box); box.appendChild(deck); box.appendChild(moi);
-    var tip = document.createElement("p"); tip.className = "deck-tip"; tip.textContent = "↔"; box.after(tip);
-    var x = 0, pause = false;
-    deck.addEventListener("pointerdown", function (e) { x = e.clientX; });
-    deck.addEventListener("pointerup", function () { next(); });
-    deck.addEventListener("pointerenter", function () { pause = true; });
-    deck.addEventListener("pointerleave", function () { pause = false; });
-    if (!calme) setInterval(function () { if (!pause && !document.hidden) next(); }, 3500);
-  }
-
   var form = $("#ask");
   if (form) {
     var choix = "", delai = "Flexible", vu = 0, dernier = 0;
@@ -72,13 +44,3 @@
   }
 })();
 
-/* Point qui suit la souris (ordinateur seulement) */
-(function () {
-  "use strict";
-  if (!matchMedia("(pointer: fine)").matches || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  var p = document.createElement("div"); p.className = "suit"; document.body.appendChild(p);
-  document.addEventListener("pointermove", function (e) {
-    p.style.opacity = 1; p.style.translate = e.clientX + "px " + e.clientY + "px";
-    p.classList.toggle("gros", !!e.target.closest("a,button,.deck"));
-  });
-})();

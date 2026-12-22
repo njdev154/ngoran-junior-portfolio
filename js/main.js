@@ -231,7 +231,7 @@
     "skip": "Skip to content",
     "nav.home": "Home", "nav.projects": "Projects", "nav.journey": "Journey",
     "nav.about": "About", "nav.contact": "Contact", "nav.cv": "Résumé",
-    "foot.role": "Computer science student", "foot.certs": "Certificates", "foot.top": "Top ↑",
+    "foot.role": "Junior web developer", "foot.certs": "Certificates", "foot.top": "Top ↑",
     "status.live": "Live", "status.demo": "Online demo", "status.wip": "In progress",
     "f.all": "All", "f.front": "Front end", "f.laravel": "Laravel · PHP", "f.live": "Live", "f.wip": "In progress",
     "f.name": "Name", "f.subject": "Subject", "f.send": "Send message",
@@ -420,7 +420,7 @@
       if (fTick) return; fTick = true;
       requestAnimationFrame(() => {
         fTick = false;
-        header.classList.toggle("floating", scrollY > 420);
+        header.classList.remove("floating");
       });
     }, { passive: true });
   }

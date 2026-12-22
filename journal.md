@@ -118,3 +118,5 @@
 - Fait : animations (pile de cartes, texte qui change, bande de logos double, nom animé), bloc « Et le vôtre ? », section méthode.
 
 - Fait : photo séparée des projets, choix du délai, case sélectionnée, protections du formulaire, contrôle de tous les fichiers JS.
+
+- Fait : photo rétablie, projets en cartes encadrées, menu téléphone clair, en-tête fixe, une seule bande de logos, doublons retirés.
