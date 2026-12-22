@@ -1010,3 +1010,5 @@ main p,main a{overflow-wrap:anywhere}
 @media (max-width:380px){.brand .logo-nom{height:22px}.nav{gap:.5rem}.nav-tools{gap:.4rem}.site-header .wrap{padding-inline:14px}}
 /* Tablettes : menu resserré pour tenir sur une ligne */
 @media (min-width:761px) and (max-width:1020px){.menu{gap:0}.menu li a{padding-inline:.4rem;font-size:.68rem;letter-spacing:.02em}.menu .menu-cv{display:none}.site-header .wrap{padding-inline:16px}.nav{gap:.5rem}.nav-tools{gap:.5rem}.nav-tools .btn{padding:.6rem .8rem!important}.brand .logo-nom{height:24px}}
+.logo-geant{display:block;width:100%;height:auto;margin:2rem auto 0;padding-bottom:2rem;transition:transform .4s}
+.logo-geant:hover{transform:translateY(-6px)}
