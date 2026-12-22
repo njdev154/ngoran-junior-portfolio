@@ -16,6 +16,6 @@ jobs:
         with:
           python-version: "3.x"
       - name: Check JavaScript syntax
-        run: node --check js/main.js
+        run: for f in js/*.js; do node --check "$f" || exit 1; done
       - name: Validate HTML and local resources
         run: python tools/check_site.py

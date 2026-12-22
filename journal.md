@@ -113,3 +113,8 @@
 ## 2026-12-21 (version finale)
 - Fait : menu corrigé sur tablette, textes anglais complétés, contrôle automatique réparé, cahier des charges retiré du dépôt local.
 - À faire : commit et push avec --force-with-lease, puis test en ligne sur de vrais appareils.
+
+## 2026-12-22
+- Fait : animations (pile de cartes, texte qui change, bande de logos double, nom animé), bloc « Et le vôtre ? », section méthode.
+
+- Fait : photo séparée des projets, choix du délai, case sélectionnée, protections du formulaire, contrôle de tous les fichiers JS.

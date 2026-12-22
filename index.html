@@ -24,6 +24,7 @@
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/intro.css">
 <script src="js/intro.js"></script>
+<link rel="stylesheet" href="css/anim.css">
 </head>
 <body>
 <div class="nj-intro" aria-hidden="true"><div class="nj-mark"><img src="assets/images/intro-nj.webp" alt=""><span class="nj-dot"></span></div><img class="nj-name" src="assets/images/nom-blanc.webp" alt=""></div>
@@ -63,7 +64,8 @@
           <span class="line"><span class="hl" data-i18n="h.l2">sites web</span></span>
           <span class="line"><span class="hl" data-i18n="h.l3">utiles.</span></span>
         </h1>
-        <p class="hero-lead" data-i18n="h.lead">Je suis <strong>N'Goran Junior</strong>, étudiant en Informatique Développeur d'Applications. J'apprends le développement web en construisant de vrais projets, pensés pour la Côte d'Ivoire.</p>
+        <p class="rot" data-wfr="des sites vitrines|des applications de gestion|des plateformes web" data-wen="showcase websites|management apps|web platforms"><span data-en="I build">Je crée</span> <b>des sites vitrines</b></p>
+<p class="hero-lead" data-i18n="h.lead">Je suis <strong>N'Goran Junior</strong>, étudiant en Informatique Développeur d'Applications. J'apprends le développement web en construisant de vrais projets, pensés pour la Côte d'Ivoire.</p>
         <div class="cta-row">
           <a class="btn btn-solid" data-magnet data-cursor="VOIR" href="#projets"><span data-i18n="h.cta1">Voir mes projets</span><span class="arr" aria-hidden="true">↗</span></a>
           <a class="btn btn-line" data-magnet href="assets/cv/CV_NGoran_Junior.pdf" target="_blank" rel="noopener" data-i18n="h.cta2">Télécharger mon CV</a>
@@ -291,166 +293,19 @@
   </section>
 
   <!-- VOTRE PROJET : sélecteur -->
-  <section class="block pj" id="votre-projet" data-watermark="PROJET">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="kicker" data-i18n="pj.kicker">Votre projet</p>
-        <h2 data-i18n="pj.title">Et votre idée, on en parle ?</h2>
-        <p data-i18n="pj.sub">Choisissez une direction, précisez les fonctions et envoyez un brief. Chaque demande sera étudiée avant de confirmer le périmètre et le délai.</p>
-      </div>
-      <div class="pj-wizard reveal" id="pj-wizard">
-        <ol class="pj-progress" aria-label="Étapes de la demande" data-i18n-aria="pj.progressLabel">
-          <li class="active" aria-current="step"><span>01</span><span data-i18n="pj.stepType">Projet</span></li>
-          <li><span>02</span><span data-i18n="pj.stepModules">Fonctions</span></li>
-          <li><span>03</span><span data-i18n="pj.stepDelay">Délai</span></li>
-          <li><span>04</span><span data-i18n="pj.stepContact">Coordonnées</span></li>
-        </ol>
-
-        <section class="pj-panel" data-pj-step="0" aria-labelledby="pj-type-title">
-          <h3 class="pj-stepname" id="pj-type-title" tabindex="-1" data-i18n="pj.s1">01 — Quel type de besoin ?</h3>
-          <div class="pj-grid" role="group" aria-labelledby="pj-type-title">
-            <button type="button" class="pj-card" data-type="saas" data-label-fr="Application SaaS" data-label-en="SaaS application" aria-pressed="false" data-cursor="CHOISIR" data-cursor-en="SELECT">
-              <span class="pj-radio" aria-hidden="true"></span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></svg>
-              <span class="pj-name" data-i18n="pj.saas">Application SaaS</span>
-              <span class="pj-desc" data-i18n="pj.saasDesc">Un service web avec comptes, rôles ou tableau de bord.</span>
-            </button>
-            <button type="button" class="pj-card" data-type="vitrine" data-label-fr="Site vitrine" data-label-en="Showcase website" aria-pressed="false" data-cursor="CHOISIR" data-cursor-en="SELECT">
-              <span class="pj-radio" aria-hidden="true"></span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 20h6M12 16v4"/></svg>
-              <span class="pj-name" data-i18n="pj.vitrine">Site vitrine</span>
-              <span class="pj-desc" data-i18n="pj.vitrineDesc">Présenter une activité, une école ou une association.</span>
-            </button>
-            <button type="button" class="pj-card" data-type="mobile" data-label-fr="Application mobile" data-label-en="Mobile app" aria-pressed="false" data-cursor="CHOISIR" data-cursor-en="SELECT">
-              <span class="pj-radio" aria-hidden="true"></span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.4"/><path d="M10 18.5h4"/></svg>
-              <span class="pj-name" data-i18n="pj.mobile">Application mobile</span>
-              <span class="pj-desc" data-i18n="pj.mobileDesc">Un besoin mobile à étudier avant de choisir la bonne solution.</span>
-            </button>
-            <button type="button" class="pj-card" data-type="ecommerce" data-label-fr="E-commerce" data-label-en="E-commerce" aria-pressed="false" data-cursor="CHOISIR" data-cursor-en="SELECT">
-              <span class="pj-radio" aria-hidden="true"></span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 8h16l-1.4 12H5.4L4 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
-              <span class="pj-name" data-i18n="pj.ecommerce">E-commerce</span>
-              <span class="pj-desc" data-i18n="pj.ecommerceDesc">Catalogue, commandes et parcours d'achat à cadrer.</span>
-            </button>
-            <button type="button" class="pj-card" data-type="ia" data-label-fr="IA & automatisation" data-label-en="AI & automation" aria-pressed="false" data-cursor="CHOISIR" data-cursor-en="SELECT">
-              <span class="pj-radio" aria-hidden="true"></span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3"/><path d="m5.6 5.6 2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg>
-              <span class="pj-name" data-i18n="pj.ai">IA & automatisation</span>
-              <span class="pj-desc" data-i18n="pj.aiDesc">Vision par ordinateur, OCR ou automatisation à cadrer.</span>
-            </button>
-            <button type="button" class="pj-card" data-type="design" data-label-fr="Design d'interface" data-label-en="Interface design" aria-pressed="false" data-cursor="CHOISIR" data-cursor-en="SELECT">
-              <span class="pj-radio" aria-hidden="true"></span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m4 16.5-.8 4.3 4.3-.8L20 7.5 16.5 4 4 16.5Z"/><path d="m14.8 5.7 3.5 3.5M4 20.8 8.3 20"/></svg>
-              <span class="pj-name" data-i18n="pj.design">Design d'interface</span>
-              <span class="pj-desc" data-i18n="pj.designDesc">Parcours, maquettes et écrans avant développement.</span>
-            </button>
-          </div>
-          <div class="pj-actions">
-            <button type="button" class="btn btn-solid pj-next" id="pj-next-type" disabled data-i18n="pj.continue">Continuer</button>
-          </div>
-        </section>
-
-        <section class="pj-panel" data-pj-step="1" aria-labelledby="pj-modules-title" hidden>
-          <h3 class="pj-stepname" id="pj-modules-title" tabindex="-1" data-i18n="pj.s2">02 — Quelles fonctions seraient utiles ?</h3>
-          <p class="pj-help" data-i18n="pj.modulesHelp">Choisissez une ou plusieurs pistes, ou laissez vide si vous préférez en discuter.</p>
-          <div class="pj-modules" id="pj-modules" role="group" aria-labelledby="pj-modules-title">
-            <div class="pj-module-set" data-module-set="saas" hidden>
-              <button type="button" class="pj-module" data-label-fr="Comptes et espaces utilisateurs" data-label-en="User accounts and spaces" aria-pressed="false" data-i18n="pj.modAccounts">Comptes et espaces utilisateurs</button>
-              <button type="button" class="pj-module" data-label-fr="Rôles et permissions" data-label-en="Roles and permissions" aria-pressed="false" data-i18n="pj.modRoles">Rôles et permissions</button>
-              <button type="button" class="pj-module" data-label-fr="Tableau de bord et rapports" data-label-en="Dashboard and reports" aria-pressed="false" data-i18n="pj.modDashboard">Tableau de bord et rapports</button>
-              <button type="button" class="pj-module" data-label-fr="Suivi de clients ou de dossiers" data-label-en="Customer or case tracking" aria-pressed="false" data-i18n="pj.modTracking">Suivi de clients ou de dossiers</button>
-            </div>
-            <div class="pj-module-set" data-module-set="vitrine" hidden>
-              <button type="button" class="pj-module" data-label-fr="Présentation des services" data-label-en="Service presentation" aria-pressed="false" data-i18n="pj.modPresentation">Présentation des services</button>
-              <button type="button" class="pj-module" data-label-fr="Formulaire de contact" data-label-en="Contact form" aria-pressed="false" data-i18n="pj.modContact">Formulaire de contact</button>
-              <button type="button" class="pj-module" data-label-fr="Inscription ou préinscription" data-label-en="Registration or pre-registration" aria-pressed="false" data-i18n="pj.modRegistration">Inscription ou préinscription</button>
-              <button type="button" class="pj-module" data-label-fr="Référencement local" data-label-en="Local search visibility" aria-pressed="false" data-i18n="pj.modLocalSeo">Référencement local</button>
-            </div>
-            <div class="pj-module-set" data-module-set="mobile" hidden>
-              <button type="button" class="pj-module" data-label-fr="Version web adaptée au mobile" data-label-en="Mobile-friendly web version" aria-pressed="false" data-i18n="pj.modMobileWeb">Version web adaptée au mobile</button>
-              <button type="button" class="pj-module" data-label-fr="Mode installable (PWA à étudier)" data-label-en="Installable mode (PWA to assess)" aria-pressed="false" data-i18n="pj.modPwa">Mode installable (PWA à étudier)</button>
-              <button type="button" class="pj-module" data-label-fr="Comptes et synchronisation" data-label-en="Accounts and sync" aria-pressed="false" data-i18n="pj.modSync">Comptes et synchronisation</button>
-              <button type="button" class="pj-module" data-label-fr="Notifications (à cadrer)" data-label-en="Notifications (to scope)" aria-pressed="false" data-i18n="pj.modNotifications">Notifications (à cadrer)</button>
-            </div>
-            <div class="pj-module-set" data-module-set="ecommerce" hidden>
-              <button type="button" class="pj-module" data-label-fr="Catalogue de produits" data-label-en="Product catalogue" aria-pressed="false" data-i18n="pj.modCatalog">Catalogue de produits</button>
-              <button type="button" class="pj-module" data-label-fr="Panier et commandes" data-label-en="Cart and orders" aria-pressed="false" data-i18n="pj.modOrders">Panier et commandes</button>
-              <button type="button" class="pj-module" data-label-fr="Paiement en ligne (à étudier)" data-label-en="Online payments (to assess)" aria-pressed="false" data-i18n="pj.modPayments">Paiement en ligne (à étudier)</button>
-              <button type="button" class="pj-module" data-label-fr="Suivi du stock" data-label-en="Stock tracking" aria-pressed="false" data-i18n="pj.modStock">Suivi du stock</button>
-            </div>
-            <div class="pj-module-set" data-module-set="ia" hidden>
-              <button type="button" class="pj-module" data-label-fr="Reconnaissance d'images" data-label-en="Image recognition" aria-pressed="false" data-i18n="pj.modVision">Reconnaissance d'images</button>
-              <button type="button" class="pj-module" data-label-fr="Lecture de texte (OCR)" data-label-en="Text extraction (OCR)" aria-pressed="false" data-i18n="pj.modOcr">Lecture de texte (OCR)</button>
-              <button type="button" class="pj-module" data-label-fr="Analyse depuis une caméra" data-label-en="Camera-based analysis" aria-pressed="false" data-i18n="pj.modCamera">Analyse depuis une caméra</button>
-              <button type="button" class="pj-module" data-label-fr="Prototype et essais" data-label-en="Prototype and testing" aria-pressed="false" data-i18n="pj.modEvaluation">Prototype et essais</button>
-            </div>
-            <div class="pj-module-set" data-module-set="design" hidden>
-              <button type="button" class="pj-module" data-label-fr="Parcours utilisateur" data-label-en="User journey" aria-pressed="false" data-i18n="pj.modResearch">Parcours utilisateur</button>
-              <button type="button" class="pj-module" data-label-fr="Maquettes filaires" data-label-en="Wireframes" aria-pressed="false" data-i18n="pj.modWireframes">Maquettes filaires</button>
-              <button type="button" class="pj-module" data-label-fr="Prototype interactif" data-label-en="Interactive prototype" aria-pressed="false" data-i18n="pj.modPrototype">Prototype interactif</button>
-              <button type="button" class="pj-module" data-label-fr="Écrans mobile et ordinateur" data-label-en="Mobile and desktop screens" aria-pressed="false" data-i18n="pj.modScreens">Écrans mobile et ordinateur</button>
-            </div>
-          </div>
-          <div class="pj-actions">
-            <button type="button" class="btn btn-line pj-back" data-pj-back="0" data-i18n="pj.back">Retour</button>
-            <button type="button" class="btn btn-solid pj-next" data-pj-next="2" data-i18n="pj.continue">Continuer</button>
-          </div>
-        </section>
-
-        <section class="pj-panel" data-pj-step="2" aria-labelledby="pj-delay-title" hidden>
-          <h3 class="pj-stepname" id="pj-delay-title" tabindex="-1" data-i18n="pj.s3">03 — Quel délai envisagez-vous ?</h3>
-          <p class="pj-help" data-i18n="pj.delayHelp">Indiquez votre préférence ; le délai réel sera discuté ensemble.</p>
-          <div class="pj-pills" role="group" aria-labelledby="pj-delay-title">
-            <button type="button" class="pj-pill" data-delay data-label-fr="Dès que possible" data-label-en="As soon as possible" aria-pressed="false" data-i18n="pj.del1">Dès que possible</button>
-            <button type="button" class="pj-pill" data-delay data-label-fr="Dans un mois" data-label-en="Within a month" aria-pressed="false" data-i18n="pj.del2">Dans un mois</button>
-            <button type="button" class="pj-pill" data-delay data-label-fr="Dans 2 à 3 mois" data-label-en="In 2 to 3 months" aria-pressed="false" data-i18n="pj.del3">Dans 2 à 3 mois</button>
-            <button type="button" class="pj-pill" data-delay data-label-fr="À définir ensemble" data-label-en="To be discussed" aria-pressed="false" data-i18n="pj.del4">À définir ensemble</button>
-          </div>
-          <div class="pj-actions">
-            <button type="button" class="btn btn-line pj-back" data-pj-back="1" data-i18n="pj.back">Retour</button>
-            <button type="button" class="btn btn-solid pj-next" id="pj-next-delay" disabled data-i18n="pj.continue">Continuer</button>
-          </div>
-        </section>
-
-        <section class="pj-panel pj-final" data-pj-step="3" aria-labelledby="pj-final-title" hidden>
-          <h3 class="pj-stepname" id="pj-final-title" tabindex="-1" data-i18n="pj.s4">04 — Vos coordonnées et votre brief</h3>
-          <dl class="pj-summary">
-            <div><dt data-i18n="pj.summaryType">Type de besoin</dt><dd id="pj-summary-type"></dd></div>
-            <div><dt data-i18n="pj.summaryModules">Fonctions</dt><dd id="pj-summary-modules"></dd></div>
-            <div><dt data-i18n="pj.summaryDelay">Délai souhaité</dt><dd id="pj-summary-delay"></dd></div>
-          </dl>
-          <p class="pj-note" data-i18n="pj.note">Cette sélection prépare la discussion. Faisabilité, périmètre et délai seront confirmés ensemble avant tout engagement.</p>
-          <form class="pj-contact-form" id="pj-contact-form" action="https://formspree.io/f/mgaevrwr" method="POST">
-            <input type="hidden" name="_subject" id="pj-subject" value="Nouvelle demande de projet">
-            <input type="hidden" name="project_type" id="pj-type-field">
-            <input type="hidden" name="features" id="pj-features-field">
-            <input type="hidden" name="preferred_timeline" id="pj-timeline-field">
-            <div class="pj-form-grid">
-              <label><span data-i18n="pj.name">Nom complet *</span><input type="text" name="name" autocomplete="name" required></label>
-              <label><span data-i18n="pj.company">Entreprise (facultatif)</span><input type="text" name="company" autocomplete="organization"></label>
-              <label><span>Email *</span><input type="email" name="email" autocomplete="email" required></label>
-              <label><span data-i18n="pj.phone">Téléphone / WhatsApp (facultatif)</span><input type="tel" name="phone" autocomplete="tel"></label>
-              <label class="pj-form-full"><span data-i18n="pj.brief">Décrivez le besoin en quelques phrases *</span><textarea name="message" rows="4" required></textarea></label>
-            </div>
-            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="pj-honeypot" aria-hidden="true">
-            <p class="pj-file-note" data-i18n="pj.fileNote">Vous pourrez transmettre un cahier des charges après le premier échange par WhatsApp ou par e-mail.</p>
-            <p class="form-privacy" data-i18n="pj.privacy">Les informations saisies sont transmises à Formspree pour acheminer votre demande. Évitez d'y inclure des informations sensibles.</p>
-            <div class="pj-actions">
-              <button type="button" class="btn btn-line pj-back" data-pj-back="2" data-i18n="pj.edit">Modifier mon projet</button>
-              <a class="btn btn-accent" id="pj-wa" href="https://wa.me/2250161506296" target="_blank" rel="noopener" data-i18n="pj.whatsapp">Continuer sur WhatsApp</a>
-              <button class="btn btn-solid" type="submit" data-i18n="pj.send">Envoyer la demande</button>
-            </div>
-            <p class="pj-form-msg" role="status" aria-live="polite"></p>
-          </form>
-        </section>
-        <p class="pj-live" id="pj-live" role="status" aria-live="polite"></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="block" id="contact">
+  <section class="block" id="methode"><div class="wrap"><h2 class="h2" data-en="How I work">Ma façon de travailler</h2><div class="way"><article class="reveal" style="--d:0.0s"><b>01</b><h3 data-en="Understand">Comprendre</h3><p data-en="I listen and restate the need.">J’écoute le besoin et je le reformule.</p></article><article class="reveal" style="--d:0.1s"><b>02</b><h3 data-en="Sketch">Maquetter</h3><p data-en="I draw the screens before coding.">Je dessine les écrans avant de coder.</p></article><article class="reveal" style="--d:0.2s"><b>03</b><h3 data-en="Build">Construire</h3><p data-en="I code in small steps with Git.">Je code par petites étapes avec Git.</p></article><article class="reveal" style="--d:0.3s"><b>04</b><h3 data-en="Check">Vérifier</h3><p data-en="I test on computer and phone.">Je teste sur ordinateur et téléphone.</p></article></div></div></section>
+<section class="yours" id="votre-projet">
+<h2><span data-en="And">Et le</span> <em data-en="yours?">vôtre ?</em></h2>
+<div class="tiles"><button type="button" class="tile" aria-pressed="false" data-type="Site vitrine"><span data-en="Showcase website">Site vitrine</span><i aria-hidden="true">▭</i></button><button type="button" class="tile" aria-pressed="false" data-type="Application SaaS"><span data-en="SaaS application">Application SaaS</span><i aria-hidden="true">⌘</i></button><button type="button" class="tile" aria-pressed="false" data-type="E-commerce"><span data-en="E-commerce">E-commerce</span><i aria-hidden="true">⛁</i></button><button type="button" class="tile" aria-pressed="false" data-type="Application de gestion"><span data-en="Management app">Application de gestion</span><i aria-hidden="true">▦</i></button><button type="button" class="tile" aria-pressed="false" data-type="Design d’interface"><span data-en="Interface design">Design d’interface</span><i aria-hidden="true">✎</i></button></div>
+<div id="suite" hidden><p data-en="By when?">Pour quand ?</p><div class="when"><button type="button" aria-pressed="false" data-v="Urgent" data-en="Urgent">Urgent</button><button type="button" aria-pressed="false" data-v="1 mois" data-en="1 month">1 mois</button><button type="button" aria-pressed="false" data-v="2 à 3 mois" data-en="2 to 3 months">2 à 3 mois</button><button type="button" aria-pressed="true" data-v="Flexible" data-en="Flexible">Flexible</button></div><div class="row"><button type="button" id="go" data-en="Let’s go →">C’est parti →</button><a id="wa" target="_blank" rel="noopener noreferrer" data-en="or WhatsApp">ou WhatsApp</a></div></div>
+<form id="ask" class="ask" action="https://formspree.io/f/mgaevrwr" method="post" hidden>
+<input type="hidden" name="type"><input type="hidden" name="delai" value="Flexible"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden>
+<input name="name" required maxlength="80" placeholder="Nom / Name" aria-label="Nom">
+<input type="email" name="email" required maxlength="120" placeholder="Email" aria-label="Email">
+<textarea name="message" required maxlength="2000" rows="4" placeholder="Votre idée / Your idea" aria-label="Message"></textarea>
+<div class="row"><button type="submit" data-en="Send">Envoyer</button></div>
+<output></output></form></section>
+<section class="block" id="contact">
     <div class="wrap">
       <div class="contact reveal">
         <div class="contact-grid">
@@ -620,5 +475,6 @@ window.PF_PAGE_EN = {
 };
 </script>
 <script src="js/main.js" defer></script>
+<script src="js/anim.js" defer></script>
 </body>
 </html>
