@@ -10,9 +10,9 @@
   --ink:#101418;
   --muted:#5B666E;
   --line:#DCE4E9;
-  --accent:#1A35D6;          /* bleu profond : texte, liens */
-  --accent-bright:#6C82FF;   /* bleu signature : motion, détails */
-  --accent-soft:#E9ECFF;
+  --accent:#2A7FA3;          /* bleu profond : texte, liens */
+  --accent-bright:#79C9EA;   /* bleu signature : motion, détails */
+  --accent-soft:#E3F2F9;
   --dark:#0E1418;            /* footer */
   --ok:#1E9E6A;
   --warn:#C77E1F;
@@ -228,7 +228,7 @@ body.cursor-on .cursor{opacity:1}
 .btn-line{border-color:var(--ink);color:var(--ink);background:transparent}
 .btn-line:hover{background:var(--ink);color:#fff}
 .btn-accent{background:var(--accent-bright);color:var(--ink)}
-.btn-accent:hover{box-shadow:0 12px 30px -10px rgba(108,130,255,.8)}
+.btn-accent:hover{box-shadow:0 12px 30px -10px rgba(121,201,234,.8)}
 .btn .arr{transition:transform .4s var(--ease)}
 .btn:hover .arr{transform:translate(3px,-3px)}
 @media (hover:hover) and (pointer:fine){
@@ -458,7 +458,7 @@ form.contact-form{display:grid;gap:1.1rem}
   transform:translate(var(--magnet-x,0px),var(--magnet-y,0px));
   transition:all .4s var(--ease);
 }
-.btn-giant:hover{box-shadow:0 24px 60px -18px rgba(108,130,255,.7)}
+.btn-giant:hover{box-shadow:0 24px 60px -18px rgba(121,201,234,.7)}
 @media (hover:hover) and (pointer:fine){
   .btn-giant:hover{transform:translate(var(--magnet-x,0px),var(--magnet-y,0px)) translateY(-3px) scale(1.02)}
 }
@@ -655,7 +655,7 @@ form.contact-form{display:grid;gap:1.1rem}
 .card{position:relative}
 .card::after{
   content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;
-  background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(108,130,255,.22),transparent 65%);
+  background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(121,201,234,.22),transparent 65%);
   transition:opacity .35s;
 }
 .card:hover::after{opacity:1}
