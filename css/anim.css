@@ -49,3 +49,14 @@ body.menu-open .burger,body.menu-open .lang button{color:#101418;border-color:#1
 @media (hover:none){.burger:hover{background:transparent;border-color:#10141822;transform:none}}
 [data-home] .site-footer{padding-top:1rem}[data-home] .site-footer div:has(>.btn-giant){display:none}.marquee-logos{scroll-margin-top:200px}
 body:not([data-home]) .card img{aspect-ratio:2/1!important;width:100%!important;height:auto!important;max-height:none!important;object-fit:cover!important;object-position:top!important}
+.rail-bar{display:none}
+@media (max-width:1020px){
+.rail{display:flex!important;flex-wrap:nowrap!important;gap:14px!important;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;padding:4px 2px 12px}
+.rail::-webkit-scrollbar{display:none}
+.rail>*{flex:0 0 86%;min-width:0;scroll-snap-align:start;margin:0!important}
+.rail>.reveal,.rail>.card{opacity:1!important;transform:none!important}
+.rail>[hidden]{display:none!important}
+.rail-bar{display:flex;align-items:center;justify-content:center;gap:1.2rem;margin-top:.5rem;font:700 .85rem "JetBrains Mono",monospace}
+.rail-bar button{width:48px;height:48px;border-radius:50%;border:1px solid #10141822;background:#fff;color:#101418;font-size:1.2rem;cursor:pointer}
+}
+@media (min-width:600px) and (max-width:1020px){.rail>*{flex-basis:47%}}

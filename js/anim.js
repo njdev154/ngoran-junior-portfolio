@@ -44,3 +44,34 @@
   }
 })();
 
+
+/* Téléphone et tablette : projets à balayer */
+(function () {
+  "use strict";
+  var first = document.querySelector(".proj, .card");
+  if (!first) return;
+  var rail = first.parentElement;
+  rail.classList.add("rail");
+  var bar = document.createElement("div");
+  bar.className = "rail-bar";
+  bar.innerHTML = '<button type="button" aria-label="Projet précédent">←</button><span aria-live="polite"></span><button type="button" aria-label="Projet suivant">→</button>';
+  rail.after(bar);
+  var out = bar.querySelector("span");
+  function visibles() { return [].filter.call(rail.children, function (c) { return c.offsetWidth > 0; }); }
+  function position() {
+    var v = visibles(), i = 0, min = 1e9;
+    v.forEach(function (c, n) { var d = Math.abs(c.getBoundingClientRect().left - rail.getBoundingClientRect().left); if (d < min) { min = d; i = n; } });
+    if (rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 4) i = v.length - 1;
+    out.textContent = v.length ? (i + 1) + " / " + v.length : "";
+  }
+  bar.querySelectorAll("button").forEach(function (b, n) {
+    b.addEventListener("click", function () {
+      var v = visibles()[0];
+      if (v) rail.scrollBy({ left: (n ? 1 : -1) * (v.offsetWidth + 14), behavior: "smooth" });
+    });
+  });
+  rail.addEventListener("scroll", position, { passive: true });
+  document.addEventListener("click", function (e) { if (e.target.closest(".fbtn")) setTimeout(function () { rail.scrollLeft = 0; position(); }, 350); });
+  window.addEventListener("resize", position);
+  setTimeout(position, 200);
+})();

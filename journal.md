@@ -120,3 +120,5 @@
 - Fait : photo séparée des projets, choix du délai, case sélectionnée, protections du formulaire, contrôle de tous les fichiers JS.
 
 - Fait : photo rétablie, projets en cartes encadrées, menu téléphone clair, en-tête fixe, une seule bande de logos, doublons retirés.
+
+- Fait : projets à balayer sur téléphone et tablette, texte anglais d’accueil corrigé.
